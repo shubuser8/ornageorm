@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="OrangeHRMSuit" parallel="methods" thread-count="5">
+    <test name="OrangeHRMTest">
+<classes>
+    <class name="com.orangehrm.tests.DummyTest"> </class>
+    <class name="com.orangehrm.tests.DummyTest2"> </class>
+    <class name="com.orangehrm.tests.LoginPageTest"> </class>
+    <class name="com.orangehrm.tests.HomePagetest"> </class>
+
+</classes>
+    </test>
+</suite>

@@ -1,0 +1,856 @@
+2025-09-24 14:07:34 [main] INFO  BaseClass - config file loaded
+2025-09-24 14:07:48 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-24 14:07:48 [main] INFO  BaseClass - Action driver instance is created
+2025-09-24 14:07:58 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-24 14:07:58 [main] INFO  BaseClass - Action driver instance is created
+2025-09-24 14:09:13 [main] INFO  BaseClass - config file loaded
+2025-09-24 14:09:20 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-24 14:09:20 [main] INFO  BaseClass - Action driver instance is created
+2025-09-24 14:09:39 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-24 14:09:39 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 10:01:42 [main] INFO  BaseClass - config file loaded
+2025-09-25 10:01:50 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 10:01:50 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 10:01:59 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 10:01:59 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 10:38:12 [main] INFO  BaseClass - config file loaded
+2025-09-25 10:38:14 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 10:38:19 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 10:38:19 [main] TRACE BaseClass - Trace message
+2025-09-25 10:38:19 [main] DEBUG BaseClass - Debug message
+2025-09-25 10:38:19 [main] WARN  BaseClass - Warn message
+2025-09-25 10:38:19 [main] INFO  ActionDriver - WebDriver instance is created
+2025-09-25 10:38:19 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 10:38:19 [main] INFO  ActionDriver - Entered Valueadmin
+2025-09-25 10:38:19 [main] INFO  ActionDriver - Entered Valueadmin
+2025-09-25 10:38:21 [main] INFO  ActionDriver - clicked an element
+2025-09-25 10:38:21 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 10:38:23 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 10:38:26 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 10:38:26 [main] TRACE BaseClass - Trace message
+2025-09-25 10:38:26 [main] DEBUG BaseClass - Debug message
+2025-09-25 10:38:26 [main] WARN  BaseClass - Warn message
+2025-09-25 10:38:26 [main] INFO  ActionDriver - WebDriver instance is created
+2025-09-25 10:38:26 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 10:38:27 [main] INFO  ActionDriver - Entered Valueadmin
+2025-09-25 10:38:27 [main] INFO  ActionDriver - Entered Valueadmin123
+2025-09-25 10:38:27 [main] INFO  ActionDriver - clicked an element
+2025-09-25 10:38:29 [main] INFO  ActionDriver - clicked an element
+2025-09-25 10:38:31 [main] INFO  ActionDriver - clicked an element
+2025-09-25 10:38:33 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:26:27 [main] INFO  BaseClass - config file loaded
+2025-09-25 11:26:29 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:26:34 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:26:34 [main] TRACE BaseClass - Trace message
+2025-09-25 11:26:34 [main] DEBUG BaseClass - Debug message
+2025-09-25 11:26:34 [main] WARN  BaseClass - Warn message
+2025-09-25 11:26:34 [main] INFO  ActionDriver - WebDriver instance is created
+2025-09-25 11:26:34 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 11:26:35 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 11:26:35 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 11:26:35 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:26:37 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:26:38 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:26:43 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:26:43 [main] TRACE BaseClass - Trace message
+2025-09-25 11:26:43 [main] DEBUG BaseClass - Debug message
+2025-09-25 11:26:43 [main] WARN  BaseClass - Warn message
+2025-09-25 11:26:43 [main] INFO  ActionDriver - WebDriver instance is created
+2025-09-25 11:26:43 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 11:26:43 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 11:26:44 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 11:26:45 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:26:45 [main] INFO  ActionDriver - Element is displayedElement with text: Admin
+2025-09-25 11:26:46 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:26:48 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:26:50 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:27:37 [main] INFO  BaseClass - config file loaded
+2025-09-25 11:27:39 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:27:42 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:27:42 [main] TRACE BaseClass - Trace message
+2025-09-25 11:27:42 [main] DEBUG BaseClass - Debug message
+2025-09-25 11:27:42 [main] WARN  BaseClass - Warn message
+2025-09-25 11:27:42 [main] INFO  ActionDriver - WebDriver instance is created
+2025-09-25 11:27:42 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 11:27:43 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 11:27:43 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 11:27:43 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:27:45 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:27:46 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:27:51 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:27:51 [main] TRACE BaseClass - Trace message
+2025-09-25 11:27:51 [main] DEBUG BaseClass - Debug message
+2025-09-25 11:27:51 [main] WARN  BaseClass - Warn message
+2025-09-25 11:27:51 [main] INFO  ActionDriver - WebDriver instance is created
+2025-09-25 11:27:51 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 11:27:52 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 11:27:52 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 11:27:53 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:27:54 [main] INFO  ActionDriver - Element is displayedElement with text: Admin
+2025-09-25 11:27:54 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:27:56 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:27:58 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:28:23 [main] INFO  BaseClass - config file loaded
+2025-09-25 11:28:25 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:28:30 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:28:30 [main] TRACE BaseClass - Trace message
+2025-09-25 11:28:30 [main] DEBUG BaseClass - Debug message
+2025-09-25 11:28:30 [main] WARN  BaseClass - Warn message
+2025-09-25 11:28:30 [main] INFO  ActionDriver - WebDriver instance is created
+2025-09-25 11:28:30 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 11:28:31 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 11:28:31 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 11:28:31 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:28:33 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:28:34 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:28:39 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:28:39 [main] TRACE BaseClass - Trace message
+2025-09-25 11:28:39 [main] DEBUG BaseClass - Debug message
+2025-09-25 11:28:39 [main] WARN  BaseClass - Warn message
+2025-09-25 11:28:39 [main] INFO  ActionDriver - WebDriver instance is created
+2025-09-25 11:28:39 [main] INFO  BaseClass - Action driver instance is created
+2025-09-25 11:28:39 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 11:28:40 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 11:28:41 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:28:42 [main] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-25 11:28:42 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:28:44 [main] INFO  ActionDriver - clicked an element
+2025-09-25 11:28:48 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:58:15 [main] INFO  BaseClass - config file loaded
+2025-09-25 11:58:18 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:58:18 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:58:18 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:58:18 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created35
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Action driver instance is created
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-25 11:58:27 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-25 11:58:28 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:58:28 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-25 11:58:28 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-25 11:58:28 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-25 11:58:28 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:58:28 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:58:28 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Unable to describe element due to error: Error communicating with the remote browser. It may have died.
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [20c90be222b1f77e509504c8582a6762, getElementDomProperty [id, name]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\verma\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54316}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54316/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (20c90be222b1f77e509504c8582a6762)] -> xpath: //input[@name='username']]
+Session ID: 20c90be222b1f77e509504c8582a6762-->  admin
+2025-09-25 11:58:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 11:58:29 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:58:29 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - Trace message
+2025-09-25 11:58:29 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - Debug message
+2025-09-25 11:58:29 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - Warn message
+2025-09-25 11:58:29 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created36
+2025-09-25 11:58:29 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Action driver instance is created
+2025-09-25 11:58:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 11:58:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 11:58:37 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-25 11:58:37 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-25 11:58:37 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-25 11:58:37 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Element is displayed Driver is not initialized.
+2025-09-25 11:58:38 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 12:42:16 [main] INFO  BaseClass - config file loaded
+2025-09-25 12:42:20 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 12:42:20 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 12:42:20 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 12:42:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - Trace message
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - Debug message
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - Warn message
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created36
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialize for thread : 36
+2025-09-25 12:42:24 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 12:42:25 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 12:42:25 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 12:42:25 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 12:42:25 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created35
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialize for thread : 35
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created34
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 34
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 12:42:26 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element
+2025-09-25 12:42:27 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-25 12:42:27 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 12:42:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 12:42:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 12:42:34 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 12:42:34 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-25 12:42:34 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-25 12:42:34 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-25 12:42:34 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created35
+2025-09-25 12:42:34 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialize for thread : 35
+2025-09-25 12:42:34 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 12:42:35 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 12:42:35 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element
+2025-09-25 12:42:36 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-25 12:42:36 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element
+2025-09-25 12:42:38 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element
+2025-09-25 12:42:40 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:12:54 [main] INFO  BaseClass - config file loaded
+2025-09-25 14:12:57 [TestNG-tests-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:13:02 [TestNG-tests-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:13:02 [TestNG-tests-1] TRACE BaseClass - Trace message
+2025-09-25 14:13:02 [TestNG-tests-1] DEBUG BaseClass - Debug message
+2025-09-25 14:13:02 [TestNG-tests-1] WARN  BaseClass - Warn message
+2025-09-25 14:13:02 [TestNG-tests-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:13:02 [TestNG-tests-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:13:03 [TestNG-tests-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:13:04 [TestNG-tests-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:13:09 [TestNG-tests-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:13:09 [TestNG-tests-1] TRACE BaseClass - Trace message
+2025-09-25 14:13:09 [TestNG-tests-1] DEBUG BaseClass - Debug message
+2025-09-25 14:13:09 [TestNG-tests-1] WARN  BaseClass - Warn message
+2025-09-25 14:13:09 [TestNG-tests-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:13:09 [TestNG-tests-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:13:09 [TestNG-tests-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:13:10 [TestNG-tests-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:13:16 [TestNG-tests-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:13:16 [TestNG-tests-1] TRACE BaseClass - Trace message
+2025-09-25 14:13:16 [TestNG-tests-1] DEBUG BaseClass - Debug message
+2025-09-25 14:13:16 [TestNG-tests-1] WARN  BaseClass - Warn message
+2025-09-25 14:13:16 [TestNG-tests-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:13:16 [TestNG-tests-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:13:16 [TestNG-tests-1] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:13:16 [TestNG-tests-1] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 14:13:17 [TestNG-tests-1] INFO  ActionDriver - clicked an element
+2025-09-25 14:13:18 [TestNG-tests-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:13:19 [TestNG-tests-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:13:24 [TestNG-tests-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:13:24 [TestNG-tests-1] TRACE BaseClass - Trace message
+2025-09-25 14:13:24 [TestNG-tests-1] DEBUG BaseClass - Debug message
+2025-09-25 14:13:24 [TestNG-tests-1] WARN  BaseClass - Warn message
+2025-09-25 14:13:24 [TestNG-tests-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:13:24 [TestNG-tests-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:13:24 [TestNG-tests-1] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:13:24 [TestNG-tests-1] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:13:25 [TestNG-tests-1] INFO  ActionDriver - clicked an element
+2025-09-25 14:13:26 [TestNG-tests-1] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-25 14:13:26 [TestNG-tests-1] INFO  ActionDriver - clicked an element
+2025-09-25 14:13:28 [TestNG-tests-1] INFO  ActionDriver - clicked an element
+2025-09-25 14:13:33 [TestNG-tests-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:13:34 [TestNG-tests-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:13:39 [TestNG-tests-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:13:39 [TestNG-tests-1] TRACE BaseClass - Trace message
+2025-09-25 14:13:39 [TestNG-tests-1] DEBUG BaseClass - Debug message
+2025-09-25 14:13:39 [TestNG-tests-1] WARN  BaseClass - Warn message
+2025-09-25 14:13:39 [TestNG-tests-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:13:39 [TestNG-tests-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:13:39 [TestNG-tests-1] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:13:40 [TestNG-tests-1] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:13:41 [TestNG-tests-1] INFO  ActionDriver - clicked an element
+2025-09-25 14:13:41 [TestNG-tests-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-25 14:13:42 [TestNG-tests-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:27:11 [main] INFO  BaseClass - config file loaded
+2025-09-25 14:27:14 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:27:14 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:27:14 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:27:15 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:27:18 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:27:18 [TestNG-test-OrangeHRMTest-5] TRACE BaseClass - Trace message
+2025-09-25 14:27:18 [TestNG-test-OrangeHRMTest-5] DEBUG BaseClass - Debug message
+2025-09-25 14:27:18 [TestNG-test-OrangeHRMTest-5] WARN  BaseClass - Warn message
+2025-09-25 14:27:18 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - WebDriver instance is created37
+2025-09-25 14:27:18 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialize for thread : 37
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - Trace message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - Debug message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created34
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - Warn message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 34
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created36
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialize for thread : 36
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:27:20 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:27:21 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:27:21 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:27:21 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:27:21 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:27:22 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:27:22 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:27:23 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-25 14:27:23 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-25 14:27:23 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:27:23 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:27:25 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:27:27 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created35
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialize for thread : 35
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 14:27:28 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element
+2025-09-25 14:27:30 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:53:28 [main] INFO  BaseClass - config file loaded
+2025-09-25 14:53:31 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:53:31 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:53:31 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:53:31 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created35
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialize for thread : 35
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] TRACE BaseClass - Trace message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] DEBUG BaseClass - Debug message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] WARN  BaseClass - Warn message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - WebDriver instance is created37
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialize for thread : 37
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created34
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 34
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:53:37 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element
+2025-09-25 14:53:38 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2025-09-25 14:53:38 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 14:53:38 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element
+2025-09-25 14:53:39 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:53:39 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:53:39 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-25 14:53:39 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:53:43 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:53:43 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - Trace message
+2025-09-25 14:53:43 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - Debug message
+2025-09-25 14:53:43 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - Warn message
+2025-09-25 14:53:43 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created36
+2025-09-25 14:53:43 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialize for thread : 36
+2025-09-25 14:53:44 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:53:44 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:53:44 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:53:44 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:53:46 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-25 14:53:46 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:53:49 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:53:51 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:54:10 [main] INFO  BaseClass - config file loaded
+2025-09-25 14:54:16 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - FireFoxDriver instance is created
+2025-09-25 14:54:18 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - FireFoxDriver instance is created
+2025-09-25 14:54:19 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - FireFoxDriver instance is created
+2025-09-25 14:54:22 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - FireFoxDriver instance is created
+2025-09-25 14:54:23 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:54:23 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-25 14:54:23 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-25 14:54:23 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-25 14:54:23 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:54:23 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:54:25 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:54:25 [TestNG-test-OrangeHRMTest-5] TRACE BaseClass - Trace message
+2025-09-25 14:54:25 [TestNG-test-OrangeHRMTest-5] DEBUG BaseClass - Debug message
+2025-09-25 14:54:25 [TestNG-test-OrangeHRMTest-5] WARN  BaseClass - Warn message
+2025-09-25 14:54:25 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - WebDriver instance is created37
+2025-09-25 14:54:25 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialize for thread : 37
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - Trace message
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - Debug message
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - Warn message
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created36
+2025-09-25 14:54:26 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialize for thread : 36
+2025-09-25 14:54:27 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:54:27 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:54:27 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element
+2025-09-25 14:54:28 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-25 14:54:28 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:54:28 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-25 14:54:28 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-25 14:54:28 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-25 14:54:28 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created34
+2025-09-25 14:54:28 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 34
+2025-09-25 14:54:28 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:54:29 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-25 14:54:29 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - FireFoxDriver instance is created
+2025-09-25 14:54:30 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:54:31 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:54:32 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:54:32 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:54:38 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:54:38 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-25 14:54:38 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-25 14:54:38 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-25 14:54:38 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created35
+2025-09-25 14:54:38 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialize for thread : 35
+2025-09-25 14:54:38 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:54:38 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 14:54:39 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:54:39 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element
+2025-09-25 14:54:41 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:55:09 [main] INFO  BaseClass - config file loaded
+2025-09-25 14:55:39 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - EdgeDriver instance is created
+2025-09-25 14:55:39 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - EdgeDriver instance is created
+2025-09-25 14:55:39 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - EdgeDriver instance is created
+2025-09-25 14:55:39 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - EdgeDriver instance is created
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created35
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialize for thread : 35
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created34
+2025-09-25 14:55:54 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 34
+2025-09-25 14:55:55 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:55:55 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-25 14:55:55 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-25 14:55:55 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-25 14:55:55 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created33
+2025-09-25 14:55:55 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 33
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-5] TRACE BaseClass - Trace message
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-5] DEBUG BaseClass - Debug message
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-5] WARN  BaseClass - Warn message
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - WebDriver instance is created37
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialize for thread : 37
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-25 14:55:56 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:55:57 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - EdgeDriver instance is created
+2025-09-25 14:55:58 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:55:58 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:55:59 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element
+2025-09-25 14:55:59 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element
+2025-09-25 14:55:59 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-25 14:56:00 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:56:03 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-25 14:56:03 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - Trace message
+2025-09-25 14:56:03 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - Debug message
+2025-09-25 14:56:03 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - Warn message
+2025-09-25 14:56:03 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created36
+2025-09-25 14:56:03 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialize for thread : 36
+2025-09-25 14:56:03 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-25 14:56:04 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-25 14:56:04 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-09-25 14:56:04 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:56:05 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-25 14:56:06 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:56:08 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element
+2025-09-25 14:56:10 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:22:17 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:22:21 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:22:21 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:22:21 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:22:25 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:22:25 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-26 12:22:25 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-26 12:22:25 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-26 12:22:25 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created20
+2025-09-26 12:22:25 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 20
+2025-09-26 12:22:25 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created19
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 19
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-5] TRACE BaseClass - Trace message
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-5] DEBUG BaseClass - Debug message
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-5] WARN  BaseClass - Warn message
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - WebDriver instance is created23
+2025-09-26 12:22:27 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialize for thread : 23
+2025-09-26 12:22:28 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 12:22:28 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 12:22:28 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-09-26 12:22:30 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-26 12:22:30 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element located using: By.className: oxd-userdropdown-img
+2025-09-26 12:22:32 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element located using: By.xpath: //a[text() = 'Logout']
+2025-09-26 12:22:33 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:25:55 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:25:57 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:25:57 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:25:57 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] TRACE BaseClass - Trace message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] DEBUG BaseClass - Debug message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] WARN  BaseClass - Warn message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - WebDriver instance is created23
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialize for thread : 23
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created20
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 20
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created19
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 19
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:26:03 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:26:05 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-26 12:26:06 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element located using: By.className: oxd-userdropdown-img
+2025-09-26 12:26:09 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element located using: By.xpath: //a[text() = 'Logout']
+2025-09-26 12:26:10 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:27:26 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:28:08 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:28:45 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:28:47 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:28:53 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:28:53 [main] TRACE BaseClass - Trace message
+2025-09-26 12:28:53 [main] DEBUG BaseClass - Debug message
+2025-09-26 12:28:53 [main] WARN  BaseClass - Warn message
+2025-09-26 12:28:53 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 12:28:53 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 12:28:53 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 12:28:53 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 12:28:54 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:29:52 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:29:53 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:30:02 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:30:02 [main] TRACE BaseClass - Trace message
+2025-09-26 12:30:02 [main] DEBUG BaseClass - Debug message
+2025-09-26 12:30:02 [main] WARN  BaseClass - Warn message
+2025-09-26 12:30:02 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 12:30:02 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 12:30:02 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  Admin
+2025-09-26 12:30:02 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 12:30:04 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:30:56 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:30:58 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:31:03 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:31:03 [main] TRACE BaseClass - Trace message
+2025-09-26 12:31:03 [main] DEBUG BaseClass - Debug message
+2025-09-26 12:31:03 [main] WARN  BaseClass - Warn message
+2025-09-26 12:31:03 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 12:31:03 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 12:31:04 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 12:31:04 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-26 12:31:05 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:44:24 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:44:26 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:44:31 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:44:31 [main] TRACE BaseClass - Trace message
+2025-09-26 12:44:31 [main] DEBUG BaseClass - Debug message
+2025-09-26 12:44:31 [main] WARN  BaseClass - Warn message
+2025-09-26 12:44:31 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 12:44:31 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 12:44:31 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 12:44:32 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-26 12:44:32 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:45:46 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:45:48 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:45:54 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:45:54 [main] TRACE BaseClass - Trace message
+2025-09-26 12:45:54 [main] DEBUG BaseClass - Debug message
+2025-09-26 12:45:54 [main] WARN  BaseClass - Warn message
+2025-09-26 12:45:54 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 12:45:54 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 12:45:54 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 12:45:54 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-26 12:45:54 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:46:43 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:46:45 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:46:50 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:46:50 [main] TRACE BaseClass - Trace message
+2025-09-26 12:46:50 [main] DEBUG BaseClass - Debug message
+2025-09-26 12:46:50 [main] WARN  BaseClass - Warn message
+2025-09-26 12:46:50 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 12:46:50 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 12:46:50 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 12:46:51 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-26 12:46:51 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:47:18 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:47:20 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:47:28 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:47:28 [main] TRACE BaseClass - Trace message
+2025-09-26 12:47:28 [main] DEBUG BaseClass - Debug message
+2025-09-26 12:47:28 [main] WARN  BaseClass - Warn message
+2025-09-26 12:47:28 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 12:47:28 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 12:47:28 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  Admin
+2025-09-26 12:47:29 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 12:48:25 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:48:26 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 12:48:32 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 12:48:32 [main] TRACE BaseClass - Trace message
+2025-09-26 12:48:32 [main] DEBUG BaseClass - Debug message
+2025-09-26 12:48:32 [main] WARN  BaseClass - Warn message
+2025-09-26 12:48:32 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 12:48:32 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 12:48:32 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 12:48:33 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-26 12:48:34 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 12:50:23 [main] INFO  BaseClass - config file loaded
+2025-09-26 12:50:46 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:28:58 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:29:12 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:29:19 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:29:19 [main] TRACE BaseClass - Trace message
+2025-09-26 14:29:19 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:29:19 [main] WARN  BaseClass - Warn message
+2025-09-26 14:29:19 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:29:19 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:29:19 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 14:29:19 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-26 14:29:21 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:31:41 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:31:44 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:31:53 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:31:53 [main] TRACE BaseClass - Trace message
+2025-09-26 14:31:53 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:31:53 [main] WARN  BaseClass - Warn message
+2025-09-26 14:31:53 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:31:53 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:31:53 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:32:24 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:32:25 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:32:31 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:32:31 [main] TRACE BaseClass - Trace message
+2025-09-26 14:32:31 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:32:31 [main] WARN  BaseClass - Warn message
+2025-09-26 14:32:31 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:32:31 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:32:31 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:32:53 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:32:55 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:33:01 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:33:01 [main] TRACE BaseClass - Trace message
+2025-09-26 14:33:01 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:33:01 [main] WARN  BaseClass - Warn message
+2025-09-26 14:33:01 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:33:01 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:33:01 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:33:13 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:33:15 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:33:18 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:33:18 [main] TRACE BaseClass - Trace message
+2025-09-26 14:33:18 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:33:18 [main] WARN  BaseClass - Warn message
+2025-09-26 14:33:18 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:33:18 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:33:19 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:33:49 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:33:50 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:33:56 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:33:56 [main] TRACE BaseClass - Trace message
+2025-09-26 14:33:56 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:33:56 [main] WARN  BaseClass - Warn message
+2025-09-26 14:33:56 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:33:56 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:33:57 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:34:30 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:34:32 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:34:38 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:34:38 [main] TRACE BaseClass - Trace message
+2025-09-26 14:34:38 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:34:38 [main] WARN  BaseClass - Warn message
+2025-09-26 14:34:38 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:34:38 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:34:38 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  Admin
+2025-09-26 14:34:39 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 14:34:40 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:35:27 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:35:29 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:35:34 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:35:34 [main] TRACE BaseClass - Trace message
+2025-09-26 14:35:34 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:35:34 [main] WARN  BaseClass - Warn message
+2025-09-26 14:35:34 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:35:34 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:35:34 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  Admin
+2025-09-26 14:35:34 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 14:36:38 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:38:11 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:38:13 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:38:19 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:38:19 [main] TRACE BaseClass - Trace message
+2025-09-26 14:38:19 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:38:19 [main] WARN  BaseClass - Warn message
+2025-09-26 14:38:19 [main] INFO  ActionDriver - WebDriver instance is created3
+2025-09-26 14:38:19 [main] INFO  BaseClass - ActionDriver initialize for thread : 3
+2025-09-26 14:38:19 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  Admin
+2025-09-26 14:38:19 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 14:38:21 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:44:40 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:44:42 [main] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:44:51 [main] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:44:51 [main] TRACE BaseClass - Trace message
+2025-09-26 14:44:51 [main] DEBUG BaseClass - Debug message
+2025-09-26 14:44:51 [main] WARN  BaseClass - Warn message
+2025-09-26 14:44:51 [main] INFO  ActionDriver - WebDriver instance is created1
+2025-09-26 14:44:51 [main] INFO  BaseClass - ActionDriver initialize for thread : 1
+2025-09-26 14:44:51 [main] INFO  ActionDriver - Entered Value: Element with name: username-->  Admin
+2025-09-26 14:44:51 [main] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 14:44:51 [main] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-09-26 14:44:53 [main] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-26 14:44:53 [main] INFO  ActionDriver - clicked an element-->Element located using: By.className: oxd-userdropdown-img
+2025-09-26 14:44:55 [main] INFO  ActionDriver - clicked an element-->Element located using: By.xpath: //a[text() = 'Logout']
+2025-09-26 14:44:58 [main] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:45:09 [main] INFO  BaseClass - config file loaded
+2025-09-26 14:45:11 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:45:11 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:45:11 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:45:11 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created19
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 19
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-5] TRACE BaseClass - Trace message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-5] DEBUG BaseClass - Debug message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-5] WARN  BaseClass - Warn message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - WebDriver instance is created22
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialize for thread : 22
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - Trace message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - Debug message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - Warn message
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created21
+2025-09-26 14:45:17 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialize for thread : 21
+2025-09-26 14:45:18 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: username-->  Admin
+2025-09-26 14:45:18 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 14:45:18 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 14:45:18 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-09-26 14:45:18 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-09-26 14:45:19 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2025-09-26 14:45:19 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-09-26 14:45:19 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:45:20 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-09-26 14:45:20 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element-->Element located using: By.className: oxd-userdropdown-img
+2025-09-26 14:45:21 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-09-26 14:45:21 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element located using: By.className: oxd-userdropdown-img
+2025-09-26 14:45:22 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element with text: Logout
+2025-09-26 14:45:22 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element-->Element with text: Logout
+2025-09-26 14:45:23 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:45:23 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-09-26 14:45:23 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-09-26 14:45:23 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-09-26 14:45:23 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created18
+2025-09-26 14:45:23 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 18
+2025-09-26 14:45:23 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:45:23 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:45:24 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-09-26 14:45:24 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-09-26 14:45:24 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-09-26 14:45:24 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-09-26 14:45:24 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created20
+2025-09-26 14:45:24 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialize for thread : 20
+2025-09-26 14:45:24 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-09-26 14:45:24 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-09-26 14:45:25 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-09-26 14:45:25 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver instance is closed
+2025-09-26 14:45:26 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Text is matched: Invalid credentialsequalsInvalid credentials
+2025-09-26 14:45:26 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-10-01 11:32:46 [main] INFO  BaseClass - config file loaded
+2025-10-01 11:32:51 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2025-10-01 11:32:51 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2025-10-01 11:32:51 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2025-10-01 11:32:51 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2025-10-01 11:32:55 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-10-01 11:32:55 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - Trace message
+2025-10-01 11:32:55 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - Debug message
+2025-10-01 11:32:55 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - Warn message
+2025-10-01 11:32:55 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created18
+2025-10-01 11:32:55 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialize for thread : 18
+2025-10-01 11:32:56 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver instance is closed
+2025-10-01 11:32:57 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-10-01 11:32:57 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - Trace message
+2025-10-01 11:32:57 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - Debug message
+2025-10-01 11:32:57 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - Warn message
+2025-10-01 11:32:57 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created20
+2025-10-01 11:32:57 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialize for thread : 20
+2025-10-01 11:32:59 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-10-01 11:32:59 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered Value: Element with name: password-->  admin
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] TRACE BaseClass - Trace message
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] DEBUG BaseClass - Debug message
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] WARN  BaseClass - Warn message
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - WebDriver instance is created22
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - ActionDriver initialize for thread : 22
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: username-->  admin
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-10-01 11:33:00 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-10-01 11:33:01 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-10-01 11:33:01 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-10-01 11:33:01 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - Trace message
+2025-10-01 11:33:01 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - Debug message
+2025-10-01 11:33:01 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - Warn message
+2025-10-01 11:33:01 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created19
+2025-10-01 11:33:01 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialize for thread : 19
+2025-10-01 11:33:02 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Text is matched: Invalid credentialsequalsInvalid credentials
+2025-10-01 11:33:02 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver instance is closed
+2025-10-01 11:33:04 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2025-10-01 11:33:04 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element located using: By.className: oxd-userdropdown-img
+2025-10-01 11:33:08 [TestNG-test-OrangeHRMTest-5] INFO  ActionDriver - clicked an element-->Element located using: By.xpath: //a[text() = 'Logout']
+2025-10-01 11:33:09 [TestNG-test-OrangeHRMTest-5] INFO  BaseClass - Webdriver instance is closed
+2025-10-01 11:33:11 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximized
+2025-10-01 11:33:11 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - Trace message
+2025-10-01 11:33:11 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - Debug message
+2025-10-01 11:33:11 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - Warn message
+2025-10-01 11:33:11 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created21
+2025-10-01 11:33:11 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialize for thread : 21
+2025-10-01 11:33:12 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: username-->  Admin
+2025-10-01 11:33:12 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver instance is closed
+2025-10-01 11:33:12 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered Value: Element with name: password-->  admin123
+2025-10-01 11:33:12 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element-->Element with text: Login
+2025-10-01 11:33:13 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Element is displayed Element with text: Admin
+2025-10-01 11:33:14 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element-->Element located using: By.className: oxd-userdropdown-img
+2025-10-01 11:33:16 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element-->Element with text: Logout
+2025-10-01 11:33:18 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver instance is closed
